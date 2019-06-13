@@ -21,6 +21,9 @@ If using less as pager (the default?) type -S while viewing the diff to reenable
 # Show tracked files on whatever HEAD is pointing at
 `git ls-tree -r HEAD --name-only`
 
+# Delete branches which are merged into the current branch (and are behind HEADn and not called master or dev)
+`git branch --no-color --merged | egrep -v "(^\*|master|dev)" | xargs git branch -d`
+
 # Submodules!
 Basically submodules let you have nested git repositories. Mainly useful if you want to keep a snapshot of another repository to read from. Not the best use case if you expect to be writing to the submodules a lot.
 
