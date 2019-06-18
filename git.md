@@ -25,8 +25,9 @@ If using less as pager (the default?) type -S while viewing the diff to reenable
 `git branch --no-color --merged | egrep -v "(^\*|master|dev)" | xargs git branch -d`
 
 # Purge and clean the repository
-https://stackoverflow.com/questions/1904860/how-to-remove-unreferenced-blobs-from-my-git-repo
-`git -c gc.reflogExpire=0 -c gc.reflogExpireUnreachable=0 -c gc.rerereresolved=0 -c gc.rerereunresolved=0 -c gc.pruneExpire=now gc`
+- Be warned, I think this clears out the git stash :( 
+- https://stackoverflow.com/questions/1904860/how-to-remove-unreferenced-blobs-from-my-git-repo
+- `git -c gc.reflogExpire=0 -c gc.reflogExpireUnreachable=0 -c gc.rerereresolved=0 -c gc.rerereunresolved=0 -c gc.pruneExpire=now gc`
 
 # Submodules!
 Basically submodules let you have nested git repositories. Mainly useful if you want to keep a snapshot of another repository to read from. Not the best use case if you expect to be writing to the submodules a lot.
