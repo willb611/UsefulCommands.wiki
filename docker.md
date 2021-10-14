@@ -41,7 +41,7 @@ You can enter a new bash terminal in the container using:
 ## Expose network port
 https://docs.docker.com/config/containers/container-networking/#published-ports
 
-Run CONTAINER-NAME, exposing port 80 from the container to 8081 (e.g. http://localhost:8081/)
+Run CONTAINER-NAME, exposing port 80 from the container to 8081 (e.g. so it's accessible from http://localhost:8081/)
 ```
 docker run -p 8081:80 <CONTAINER-NAME>
 ```
