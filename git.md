@@ -21,8 +21,8 @@ If using less as pager (the default?) type -S while viewing the diff to reenable
 # Show tracked files on whatever HEAD is pointing at
 `git ls-tree -r HEAD --name-only`
 
-# Delete branches which are merged into the current branch (and are behind HEADn and not called master or dev)
-`git branch --no-color --merged | egrep -v "(^\*|master|dev)" | xargs git branch -d`
+# Delete branches which are merged into the current branch (and are behind HEADn and not called master or main or dev)
+`git branch --no-color --merged | egrep -v "(^\*|master|main|dev)" | xargs git branch -d`
 
 # Purge and clean the repository
 - Be warned, I think this clears out the git stash :( 
