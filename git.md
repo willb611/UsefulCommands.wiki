@@ -29,15 +29,6 @@ If using less as pager (the default?) type -S while viewing the diff to reenable
 - https://stackoverflow.com/questions/1904860/how-to-remove-unreferenced-blobs-from-my-git-repo
 - `git -c gc.reflogExpire=0 -c gc.reflogExpireUnreachable=0 -c gc.rerereresolved=0 -c gc.rerereunresolved=0 -c gc.pruneExpire=now gc`
 
-# Terminate Gradle instances
-Terminate Gradle instances while in a project which has the Gradle wrapper.
-
-`./gradlew --stop`
-
-Alternatively from within a location which does not have the Gradle wrapper:
-
-`gradle --stop`
-
 # Submodules!
 Basically submodules let you have nested git repositories. Mainly useful if you want to keep a snapshot of another repository to read from. Not the best use case if you expect to be writing to the submodules a lot.
 
