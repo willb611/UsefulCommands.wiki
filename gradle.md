@@ -10,7 +10,7 @@ You can make this permanent by adding the property to the `gradle.properties` fi
 org.gradle.java.home="C:\Program Files\Java\jdk-21"
 ```
 
-# Terminate Gradle instances
+# Terminate Gradle instances 
 Terminate Gradle instances while in a project which has the Gradle wrapper.
 
 `./gradlew --stop`
@@ -49,6 +49,12 @@ Then add String value `JavaHome` and modify the value to the installation, e.g. 
 ## Debug gradle dependencies for a project
 ```
 ./gradlew dependencies --info
+```
+
+## Check sources of specific module (e.g. spring-boot)
+https://docs.gradle.org/current/userguide/viewing_debugging_dependencies.html#sec:identifying-reason-dependency-selection
+```
+./gradlew -q dependencyInsight --dependency spring-boot
 ```
 
 
